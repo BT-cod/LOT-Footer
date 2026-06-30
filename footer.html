@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LOT Premium Footer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+    <style>
+        /*==========================
+    GLOBAL
+===========================*/
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+
+            font-family: 'Montserrat', sans-serif;
+            background: #111;
+            color: #fff;
+
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        /*==========================
+        FOOTER
+===========================*/
+
+        .footer {
+
+            background: #090909;
+            padding: 70px 8% 25px;
+            border-top: 1px solid rgba(255, 255, 255, .08);
+
+        }
+
+        .footer-container {
+
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr 1.3fr;
+            gap: 60px;
+
+        }
+
+        /*==========================
+      LOGO
+===========================*/
+
+        .logo img {
+
+            width: 60px;
+            margin-bottom: 30px;
+
+        }
+
+        .company-text {
+
+            color: #b8b8b8;
+            line-height: 1.9;
+            font-size: 15px;
+            margin-bottom: 35px;
+
+        }
+
+        /*==========================
+      SOCIAL
+===========================*/
+
+        .social-icons {
+
+            display: flex;
+            gap: 16px;
+
+        }
+
+        .social-icons a {
+
+            width: 44px;
+            height: 44px;
+
+            border: 1px solid rgba(255, 255, 255, .15);
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            transition: .35s;
+
+            font-size: 17px;
+
+        }
+
+        .social-icons a:hover {
+
+            background: #fff;
+            color: #000;
+
+            transform: translateY(-5px);
+
+            border-color: #fff;
+
+        }
+
+        /*==========================
+      HEADINGS
+===========================*/
+
+        .footer-column h3,
+        .payment h3,
+        .newsletter h3 {
+
+            font-size: 15px;
+
+            letter-spacing: 3px;
+
+            font-weight: 600;
+
+            margin-bottom: 45px;
+
+            position: relative;
+
+        }
+
+        .footer-column h3::after,
+        .payment h3::after,
+        .newsletter h3::after {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: -15px;
+
+            width: 42px;
+            height: 2px;
+
+            background: #fff;
+
+            transition: .4s;
+
+        }
+
+        .footer-column:hover h3::after,
+        .payment:hover h3::after,
+        .newsletter:hover h3::after {
+
+            width: 70px;
+
+        }
+
+        /*==========================
+      LINKS
+===========================*/
+
+        .footer-column ul {
+
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+
+        }
+
+        .footer-column ul li {
+
+            overflow: hidden;
+
+        }
+
+        .footer-column ul li a {
+
+            color: #d5d5d5;
+
+            display: inline-flex;
+
+            align-items: center;
+
+            transition: .35s;
+
+            position: relative;
+
+            font-size: 15px;
+
+        }
+
+        .footer-column ul li a::after {
+
+            content: "→";
+
+            margin-left: 10px;
+
+            opacity: 0;
+
+            transform: translateX(-10px);
+
+            transition: .35s;
+
+        }
+
+        .footer-column ul li a:hover {
+
+            color: #fff;
+
+            padding-left: 8px;
+
+        }
+
+        .footer-column ul li a:hover::after {
+
+            opacity: 1;
+
+            transform: translateX(0);
+
+        }
+
+        /*==========================
+      CONTACT
+===========================*/
+
+        .contact-item {
+
+            display: flex;
+
+            gap: 15px;
+
+            margin-bottom: 30px;
+
+        }
+
+        .contact-item i {
+
+            font-size: 18px;
+
+            color: #fff;
+
+            margin-top: 4px;
+
+            width: 18px;
+
+        }
+
+        .contact-item p {
+
+            color: #d5d5d5;
+
+            line-height: 1.8;
+
+            font-size: 15px;
+
+        }
+
+        /*==========================
+ SECOND ROW
+===========================*/
+
+        .footer-bottom-container {
+
+            margin-top: 70px;
+
+            border-top: 2px solid rgba(175, 173, 173, 0.651);
+
+            padding-top: 55px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 80px;
+
+        }
+
+        /*==========================
+ PAYMENT
+===========================*/
+
+        .payment {
+
+            flex: 1;
+
+        }
+
+        .payment-icons {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 15px;
+
+        }
+
+        .payment-card{
+
+    width:90px;
+    height:55px;
+
+    background:#fff;
+
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.payment-card img{
+
+    width:60px;
+    max-height:28px;
+    object-fit:contain;
+
+}
+
+.payment-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 10px 25px rgba(255,255,255,.18);
+
+}
+
+        /*==========================
+ NEWSLETTER
+===========================*/
+
+        .newsletter {
+
+            flex: 1;
+
+        }
+
+        .newsletter p {
+
+            color: #bdbdbd;
+
+            line-height: 1.8;
+
+            margin-bottom: 30px;
+
+        }
+
+        .newsletter-box {
+
+            display: flex;
+
+            border: 1px solid rgba(255, 255, 255, .15);
+
+            overflow: hidden;
+
+            border-radius: 6px;
+
+        }
+
+        .newsletter-box input {
+
+            flex: 1;
+
+            height: 56px;
+
+            background: transparent;
+
+            border: none;
+
+            outline: none;
+
+            color: #fff;
+
+            padding: 0 20px;
+
+            font-size: 15px;
+
+        }
+
+        .newsletter-box input::placeholder {
+
+            color: #888;
+
+        }
+
+        .newsletter-box button {
+
+            width: 70px;
+
+            background: transparent;
+
+            color: #fff;
+
+            border: none;
+
+            cursor: pointer;
+
+            transition: .35s;
+
+            font-size: 20px;
+
+        }
+
+        .newsletter-box button:hover {
+
+            background: #fff;
+
+            color: #000;
+
+        }
+
+        /*==========================
+ COPYRIGHT
+===========================*/
+
+        .copyright {
+
+            border-top: 2px solid rgba(175, 173, 173, 0.651);
+
+            margin-top: 55px;
+
+            padding-top: 28px;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            color: #9b9b9b;
+
+            font-size: 14px;
+
+        }
+
+        .copyright strong {
+
+            color: #fff;
+
+        }
+
+        /*==========================
+ HOVER COLUMN
+===========================*/
+
+        .footer-column {
+
+            transition: .35s;
+
+        }
+
+        .footer-column:hover {
+
+            transform: translateY(-4px);
+
+        }
+
+        /*==========================
+ RESPONSIVE
+===========================*/
+
+        @media(max-width:1200px) {
+
+            .footer-container {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+            .contact {
+
+                grid-column: span 2;
+
+            }
+
+            .footer-bottom-container {
+
+                flex-direction: column;
+
+                gap: 60px;
+
+            }
+
+        }
+
+        @media(max-width:768px) {
+
+            .footer {
+
+                padding: 60px 25px 25px;
+
+            }
+
+            .footer-container {
+
+                grid-template-columns: 1fr;
+
+                gap: 50px;
+
+            }
+
+            .contact {
+
+                grid-column: unset;
+
+            }
+
+            .footer-bottom-container {
+
+                gap: 45px;
+
+            }
+
+            .copyright {
+
+                flex-direction: column;
+
+                gap: 15px;
+
+                text-align: center;
+
+            }
+
+            .payment-icons {
+
+                justify-content: center;
+
+            }
+
+            .social-icons {
+
+                justify-content: center;
+
+            }
+
+            .company {
+
+                text-align: center;
+
+            }
+
+            .logo img {
+
+                margin: auto;
+                margin-bottom: 30px;
+
+            }
+
+            .newsletter {
+
+                text-align: center;
+
+            }
+
+        }
+
+        @media(max-width:500px) {
+
+            .newsletter-box {
+
+                flex-direction: column;
+
+            }
+
+            .newsletter-box input {
+
+                width: 100%;
+
+            }
+
+            .newsletter-box button {
+
+                width: 100%;
+                height: 55px;
+
+            }
+
+            .payment-icons div {
+
+                width: 70px;
+                height: 45px;
+
+                font-size: 13px;
+
+            }
+
+        }
+
+        /*==========================
+    SCROLL ANIMATION
+===========================*/
+
+        .hidden-footer {
+
+            opacity: 0;
+
+            transform: translateY(40px);
+
+            transition: all .8s ease;
+
+        }
+
+        .show-footer {
+
+            opacity: 1;
+
+            transform: translateY(0);
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <!-- ===========================
+      FOOTER STARTS
+============================ -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+
+            <!-- LEFT -->
+
+            <div class="footer-column company">
+
+                <div class="logo">
+
+                    <img src="Legend_of_Toys_White_Transparent_logo.png" alt="LOT Logo">
+
+                </div>
+
+                <p class="company-text">
+
+                    LOT brings thoughtfully crafted toys, puzzles and collectibles that inspire creativity,
+                    learning and fun for every generation.
+
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- ABOUT -->
+
+            <div class="footer-column">
+
+                <h3>ABOUT LOT</h3>
+
+                <ul>
+
+                    <li><a href="#">Our Story</a></li>
+
+                    <li><a href="#">Why LOT</a></li>
+
+                    <li><a href="#">Our Mission</a></li>
+
+                    <li><a href="#">Press & Media</a></li>
+
+                    <li><a href="#">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+
+
+
+
+
+            <!-- AVAILABLE -->
+
+            <div class="footer-column">
+
+                <h3>ALSO AVAILABLE ON</h3>
+
+                <ul>
+
+                    <li><a href="#">Amazon</a></li>
+
+                    <li><a href="#">Flipkart</a></li>
+
+                </ul>
+
+            </div>
+
+
+
+
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>QUICK LINKS</h3>
+
+                <ul>
+
+                    <li><a href="#">My Account</a></li>
+
+                    <li><a href="#">Track Order</a></li>
+
+                    <li><a href="#">Returns & Exchange</a></li>
+
+                    <li><a href="#">FAQs</a></li>
+
+                    <li><a href="#">Terms & Conditions</a></li>
+
+                    <li><a href="#">Privacy Policy</a></li>
+
+                </ul>
+
+            </div>
+
+
+
+
+
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-column contact">
+
+                <h3>GET IN TOUCH</h3>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <p>
+
+                        Bangalore, Karnataka<br>
+
+                        India - 560001
+
+                    </p>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <p>
+
+                        hello@legendoftoys.com
+
+                    </p>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <p>
+
+                        +91 98765 43210
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <!-- SECOND ROW -->
+
+        <div class="footer-bottom-container">
+
+            <div class="payment">
+
+                <h3>WE ACCEPT</h3>
+
+<div class="payment-icons">
+
+    <div class="payment-card">
+        <img src="https://img.shields.io/badge/VISA-1A1F71?style=for-the-badge&logo=visa&logoColor=white" alt="Visa">
+    </div>
+
+    <div class="payment-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+    </div>
+
+    <div class="payment-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/American_Express_logo.svg" alt="American Express">
+    </div>
+
+    <div class="payment-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg" alt="Google Pay">
+    </div>
+
+    <div class="payment-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/UPI-Logo-vector.svg" alt="UPI">
+    </div>
+
+</div>
+
+            </div>
+
+
+
+
+
+            <div class="newsletter">
+
+                <h3>STAY IN THE LOOP</h3>
+
+                <p>
+
+                    Subscribe to receive exclusive offers,
+                    new arrivals and exciting updates.
+
+                </p>
+
+                <div class="newsletter-box">
+
+                    <input type="email" placeholder="Enter your email">
+
+                    <button>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="copyright">
+
+            <p>
+
+                © 2026 <strong>Legend Of Toys</strong>. All Rights Reserved.
+
+            </p>
+
+            <p>
+
+                GST No : XXXXXXXXXXXXX
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <script>
+
+        /*====================================
+                LOT FOOTER JS
+        ====================================*/
+
+        // Newsletter Subscribe
+
+        const newsletterInput = document.querySelector(".newsletter-box input");
+        const newsletterButton = document.querySelector(".newsletter-box button");
+
+        newsletterButton.addEventListener("click", subscribe);
+
+        newsletterInput.addEventListener("keypress", function (e) {
+
+            if (e.key === "Enter") {
+
+                subscribe();
+
+            }
+
+        });
+
+        function subscribe() {
+
+            const email = newsletterInput.value.trim();
+
+            if (email === "") {
+
+                alert("Please enter your email address.");
+                newsletterInput.focus();
+                return;
+
+            }
+
+            const emailRegex =
+                /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailRegex.test(email)) {
+
+                alert("Please enter a valid email.");
+                newsletterInput.focus();
+                return;
+
+            }
+
+            alert("🎉 Thank you for subscribing to LOT!");
+
+            newsletterInput.value = "";
+
+        }
+
+
+        /*====================================
+            Smooth Hover Glow
+        ====================================*/
+
+        const columns = document.querySelectorAll(".footer-column");
+
+        columns.forEach(column => {
+
+            column.addEventListener("mouseenter", () => {
+
+                column.style.transition = ".35s";
+                column.style.filter = "brightness(1.08)";
+
+            });
+
+            column.addEventListener("mouseleave", () => {
+
+                column.style.filter = "brightness(1)";
+
+            });
+
+        });
+
+
+        /*====================================
+            Social Icon Ripple
+        ====================================*/
+
+        const socials = document.querySelectorAll(".social-icons a");
+
+        socials.forEach(icon => {
+
+            icon.addEventListener("mouseenter", () => {
+
+                icon.style.boxShadow = "0 0 18px rgba(255,255,255,.25)";
+
+            });
+
+            icon.addEventListener("mouseleave", () => {
+
+                icon.style.boxShadow = "none";
+
+            });
+
+        });
+
+
+        /*====================================
+              Payment Hover
+        ====================================*/
+
+        const cards = document.querySelectorAll(".payment-icons div");
+
+        cards.forEach(card => {
+
+            card.addEventListener("mouseenter", () => {
+
+                card.style.boxShadow = "0 8px 20px rgba(255,255,255,.12)";
+
+            });
+
+            card.addEventListener("mouseleave", () => {
+
+                card.style.boxShadow = "none";
+
+            });
+
+        });
+
+
+        /*====================================
+              Link Animation Delay
+        ====================================*/
+
+        const links = document.querySelectorAll(".footer-column ul li");
+
+        links.forEach((item, index) => {
+
+            item.style.transitionDelay = `${index * 40}ms`;
+
+        });
+
+
+        /*====================================
+              Fade In Animation
+        ====================================*/
+
+        const observer = new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("show-footer");
+
+                }
+
+            });
+
+        },
+            {
+                threshold: 0.15
+            });
+
+        document.querySelectorAll(".footer-column,.payment,.newsletter")
+            .forEach(el => {
+
+                el.classList.add("hidden-footer");
+                observer.observe(el);
+
+            });
+
+    </script>
+
+</body>
+
+</html>
